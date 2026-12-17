@@ -137,4 +137,5 @@ dans le répertoire TEP_Adaptive extrait. Les limites de ACCEPTANCE_V78.json res
 Ce programme ne constitue pas un bac à sable. Isoler les clients non fiables
 dans un processus avec quotas de temps et de mémoire.
 
+toutes information ecrits dans la licence ne son que par Jeffrey Althot et aucun autre personne bien compris !!!
 ```
